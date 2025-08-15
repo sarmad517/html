@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+      EDUCATIONAL DETAILS
+    </title>
+    <style>
+body {
+  background-color: lightblue; /* choose any color */
+}
+</style>
+</head>
+<body>
+<nav>
+<a href="#home">Home</a>
+<a href="#education">Education details</a>
+<a href="#progress">Progress</a>
+<a href="#Contact">Contact</a>
+</nav>
+<section id="home">
+<p>
+    Hi
+</p>    
+<p>
+    Welcome!This is my education tracker.
+</p>
+<p>
+    My name is Muhammad Sarmad Mirza ! 
+</p>
+<p>
+  Click on the upper attached links to change ! 
+
+</p>
+<img src="d:\pictures\IMG_1430.JPG" height="100" style="float: centre; width: 150px; height: auto;">
+</section>
+<section id="education">
+    <table border="4">
+<caption>
+  MY EDUCATIONAL DETAILS
+</caption>
+        <tr>
+          <td>Degree/course</td>
+          <td>Institution</td>
+          <td>Year</td>
+          <td>Semester</td>
+          <td>SGPA</td>
+          <td>CGPA</td>
+          <td>Percentage</td>
+        </tr>
+        <tr>
+            <td>Software engineering</td>
+            <td>University of Central Punjab</td>
+            <td>2024-2028</td>
+            <td>First</td>
+            <td>3.93</td>
+            <td>3.93</td>
+        </tr>
+        <tr>
+          <td>Software engineering</td>
+            <td>University of Central Punjab</td>
+            <td>2024-2028</td>
+            <td>Second</td>
+            <td>4.0</td>
+            <td>3.97</td>
+         </tr>
+         <tr>
+          <td>Web development</td>
+          <td>COURSERA(online)</td>
+          <td>14 August 2025</td>
+          <td>completed</td>
+          <td>Undefined</td>
+          <td>Undefined</td>
+          <td>93.2%</td>
+         </tr>
+        <tr>
+            <td>Cyber security Certificate</td>
+            <td>COURSERA(online)</td>
+            <td>Inprogress</td>
+            <td> cant be stated </td>
+            <td> cant be stated </td>
+            <td> cant be stated</td>
+        </tr>
+    </table>
+</section><br></br>
+<section id ="progress">
+<table border="4">
+<tr>
+<th>SERIAL NUMBER</th>
+<th>Degree/course</th>
+<th>University/institution</th>
+<th>Year</th>
+<th>Progress</th>
+</tr>
+<tr>
+    <td>1</td>
+    <td>MATRIC</td>
+    <td>FGS</td>
+    <td>2022</td>
+    <td>completed</td>
+</tr>
+<tr>
+<td>2</td>
+<td>INTERMEDIATE</td>
+<td>PGC</td>
+<td>2024</td>
+<td>completed</td>
+</tr>
+<tr>
+    <td>3</td>
+<td>WEB development(HTML)</td>
+<td>COURSERA</td>
+<td>2025</td>
+<td>completed</td>
+</tr>
+<tr>
+    <td>4</td>
+    <td>SOFTWARE engineering</td>
+    <td>UCP</td>
+    <td>2024-2028</td>
+<td>in progress</td>
+</tr>
+<tr>
+    <td>5</td>
+    <td>CYBERSECURITY </td>
+    <td>COURSERA</td>
+    <td>SOON</td>
+    <td>in progress</td>
+</tr>
+</table>
+</section>
+<section id="Contact">
+<ul><li>PHONE NUMBER= 0346-4448888</li>
+  <li>email=murtaza8668666@gmail.com</li>
+  </ul>
+  
+</section>
+</body>
+</html>
+<style>
+section {
+  display: none; /* hide all sections initially */
+}
+section.active {
+  display: block; /* show only the active section */
+}
+</style>
+
+<script>
+const links = document.querySelectorAll('nav a');
+const sections = document.querySelectorAll('section');
+
+links.forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault(); // prevent default anchor behavior
+    const target = document.querySelector(link.getAttribute('href'));
+
+    sections.forEach(sec => sec.classList.remove('active')); // hide all
+    target.classList.add('active'); // show only clicked section
+  });
+});
+
+// Show home section by default
+document.querySelector('#home').classList.add('active');
+</script>
